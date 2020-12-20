@@ -1,5 +1,5 @@
 ## 1. Clone the project to your file.
-use the command : `$ clone https://github.com/achiyazigi/directional-weighted-graph-DS.git`
+use the command : `$ git clone https://github.com/achiyazigi/directional-weighted-graph-DS.git`
 ## 2. Open the terminal from the project folder (known as "directional-weighted-graph").
 Navigate to the folder using cd command.
 ## 3. Run 
