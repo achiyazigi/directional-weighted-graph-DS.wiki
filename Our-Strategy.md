@@ -7,6 +7,6 @@
 6. We added a nice feature which marks pokemons popped in the way of an agent after step 3.
 
 ## the project structure: 
-Engine: get the user input, creates the threads (code and graphics) and start them.
-Myclient: the actual code described above, runnable and executed with "code" thread, starts another thread "mover" to make moves.
-Frame: creates the graphics using Jframe (repaint by graphics thread) - 144 fps.
+* Engine: get the user input, creates the threads (code and graphics) and start them.
+* Myclient: the actual code described above, runnable and executed with "code" thread, starts another thread "mover" to make moves.
+* Frame: creates the graphics using Jframe (repaint by graphics thread) - 144 fps.
